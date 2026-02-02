@@ -1,0 +1,637 @@
+{
+  "info": {
+    "_postman_id": "ca208fb8-a426-4202-bcdf-159733466721",
+    "name": "REST API Assignment Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "51754675",
+    "_collection_link": "https://go.postman.co/collection/51754675-ca208fb8-a426-4202-bcdf-159733466721?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "localhost:8080/employees",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "localhost:8080/employees",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "employees"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "localhost:8080/employees",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "localhost:8080/employees",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "employees"
+              ]
+            }
+          },
+          "_postman_previewlanguage": null,
+          "header": null,
+          "cookie": [],
+          "body": null
+        }
+      ]
+    },
+    {
+      "name": "localhost:8080/employees",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": null,\r\n    \"email\": \"deep@gm ail.com\",\r\n    \"active\": true,\r\n    \"password\": null\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:8080/employees",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "employees"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "localhost:8080/employees",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\": \"prit\",\r\n    \"email\": \"prit@gmail.com\",\r\n    \"active\": true,\r\n    \"password\": \"password123\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:8080/employees",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "employees"
+              ]
+            }
+          },
+          "_postman_previewlanguage": "",
+          "header": [],
+          "cookie": [
+            {
+              "expires": "Invalid Date",
+              "domain": "",
+              "path": ""
+            }
+          ],
+          "body": ""
+        },
+        {
+          "name": "localhost:8080/employees",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\": null,\r\n    \"email\": \"deep@gm ail.com\",\r\n    \"active\": true,\r\n    \"password\": null\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:8080/employees",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "employees"
+              ]
+            }
+          },
+          "_postman_previewlanguage": null,
+          "header": null,
+          "cookie": [],
+          "body": null
+        }
+      ]
+    },
+    {
+      "name": "localhost:8080/employees/f4fec9d0-ec13-46c0-8e68-8d3ae07ddcdd",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "localhost:8080/employees/2fa4a927-3a98-4363-acbe-3ebeed82c809",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "employees",
+            "2fa4a927-3a98-4363-acbe-3ebeed82c809"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "localhost:8080/employees/f4fec9d0-ec13-46c0-8e68-8d3ae07ddcdd",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "localhost:8080/employees/f4fec9d0-ec13-46c0-8e68-8d3ae07ddcdd",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "employees",
+                "f4fec9d0-ec13-46c0-8e68-8d3ae07ddcdd"
+              ]
+            }
+          },
+          "_postman_previewlanguage": null,
+          "header": null,
+          "cookie": [],
+          "body": null
+        }
+      ]
+    },
+    {
+      "name": "localhost:8080/employees/f4fec9d0-ec13-46c0-8e68-8d3ae07ddcdd",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"aayush\",\r\n    \"email\": \"aayushlad@gmail.com\",\r\n    \"is_active\": true,\r\n    \"password\": \"123!@#\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:8080/employees/2fa4a927-3a98-4363-acbe-3ebeed82c809",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "employees",
+            "2fa4a927-3a98-4363-acbe-3ebeed82c809"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "localhost:8080/employees/f4fec9d0-ec13-46c0-8e68-8d3ae07ddcdd",
+          "originalRequest": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\": \"aayush\",\r\n    \"email\": \"aayushlad@gmail.com\",\r\n    \"is_active\": true,\r\n    \"password\": \"123!@#\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:8080/employees/f4fec9d0-ec13-46c0-8e68-8d3ae07ddcdd",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "employees",
+                "f4fec9d0-ec13-46c0-8e68-8d3ae07ddcdd"
+              ]
+            }
+          },
+          "_postman_previewlanguage": null,
+          "header": null,
+          "cookie": [],
+          "body": null
+        }
+      ]
+    },
+    {
+      "name": "localhost:8080/employees/toggle-state/f4fec9d0-ec13-46c0-8e68-8d3ae07ddcdd",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "url": {
+          "raw": "localhost:8080/employees/toggle-state/f4fec9d0-ec13-46c0-8e68-8d3ae07ddcdd",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "employees",
+            "toggle-state",
+            "f4fec9d0-ec13-46c0-8e68-8d3ae07ddcdd"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "localhost:8080/employees/toggle-state/f4fec9d0-ec13-46c0-8e68-8d3ae07ddcdd",
+          "originalRequest": {
+            "method": "PATCH",
+            "header": [],
+            "url": {
+              "raw": "localhost:8080/employees/toggle-state/f4fec9d0-ec13-46c0-8e68-8d3ae07ddcdd",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "employees",
+                "toggle-state",
+                "f4fec9d0-ec13-46c0-8e68-8d3ae07ddcdd"
+              ]
+            }
+          },
+          "_postman_previewlanguage": null,
+          "header": null,
+          "cookie": [],
+          "body": null
+        },
+        {
+          "name": "localhost:8080/employees/toggle-state/f4fec9d0-ec13-46c0-8e68-8d3ae07ddcdd",
+          "originalRequest": {
+            "method": "PATCH",
+            "header": [],
+            "url": {
+              "raw": "localhost:8080/employees/toggle-state/2fa4a927-3a98-4363-acbe-3ebeed82c809",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "employees",
+                "toggle-state",
+                "2fa4a927-3a98-4363-acbe-3ebeed82c809"
+              ]
+            }
+          },
+          "_postman_previewlanguage": "",
+          "header": [],
+          "cookie": [
+            {
+              "expires": "Invalid Date",
+              "domain": "",
+              "path": ""
+            }
+          ],
+          "body": ""
+        }
+      ]
+    },
+    {
+      "name": "localhost:8080/employees/f4fec9d0-ec13-46c0-8e68-8d3ae07ddcdd",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "localhost:8080/employees/f4fec9d0-ec13-46c0-8e68-8d3ae07ddcdd",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "employees",
+            "f4fec9d0-ec13-46c0-8e68-8d3ae07ddcdd"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "localhost:8080/employees/f4fec9d0-ec13-46c0-8e68-8d3ae07ddcdd",
+          "originalRequest": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "localhost:8080/employees/edfef583-a57c-4bd8-be90-f24c84a9a123",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "employees",
+                "edfef583-a57c-4bd8-be90-f24c84a9a123"
+              ]
+            }
+          },
+          "_postman_previewlanguage": "",
+          "header": [],
+          "cookie": [
+            {
+              "expires": "Invalid Date",
+              "domain": "",
+              "path": ""
+            }
+          ],
+          "body": ""
+        }
+      ]
+    },
+    {
+      "name": "localhost:8080/auth/get-auth-token",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "localhost:8080/employees/get-auth-token",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "employees",
+            "get-auth-token"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "localhost:8080/auth/get-auth-token",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "localhost:8080/employees/get-auth-token",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "employees",
+                "get-auth-token"
+              ]
+            }
+          },
+          "_postman_previewlanguage": null,
+          "header": null,
+          "cookie": [],
+          "body": null
+        }
+      ]
+    },
+    {
+      "name": "localhost:8080/employees/toggle-state/f4fec9d0-ec13-46c0-8e68-8d3ae07ddcdd",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "url": {
+          "raw": "localhost:8080/employees/toggle-state/2fa4a927-3a98-4363-acbe-3ebeed82c809",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "employees",
+            "toggle-state",
+            "2fa4a927-3a98-4363-acbe-3ebeed82c809"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "localhost:8080/employees/toggle-state/f4fec9d0-ec13-46c0-8e68-8d3ae07ddcdd",
+          "originalRequest": {
+            "method": "PATCH",
+            "header": [],
+            "url": {
+              "raw": "localhost:8080/employees/toggle-state/2fa4a927-3a98-4363-acbe-3ebeed82c809",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "employees",
+                "toggle-state",
+                "2fa4a927-3a98-4363-acbe-3ebeed82c809"
+              ]
+            }
+          },
+          "_postman_previewlanguage": null,
+          "header": null,
+          "cookie": [],
+          "body": null
+        }
+      ]
+    },
+    {
+      "name": "localhost:8080/files/upload",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "car1",
+              "type": "file",
+              "uuid": "9db1a8ea-be0d-48aa-82cc-9cbb1d2c15fe",
+              "src": "/C:/Users/ladddaay/Downloads/car1.jpg"
+            }
+          ]
+        },
+        "url": {
+          "raw": "localhost:8080/files/upload",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "files",
+            "upload"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "localhost:8080/books",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"The midnight Library\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:8080/books",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "books"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"black book\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:8080/books",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "books"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "localhost:8080/books/476b9105-9dc9-40a3-980b-80292dd8128d",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"id\": \"476b9105-9dc9-40a3-980b-80292dd8128d\",\r\n    \"name\": \"black guyyu book\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "localhost:8080/books/476b9105-9dc9-40a3-980b-80292dd8128d",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "books",
+            "476b9105-9dc9-40a3-980b-80292dd8128d"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "localhost:8080/books/476b9105-9dc9-40a3-980b-80292dd8128d",
+          "originalRequest": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"id\": \"476b9105-9dc9-40a3-980b-80292dd8128d\",\r\n    \"name\": \"black guyyu book\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:8080/books/476b9105-9dc9-40a3-980b-80292dd8128d",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "books",
+                "476b9105-9dc9-40a3-980b-80292dd8128d"
+              ]
+            }
+          },
+          "_postman_previewlanguage": null,
+          "header": null,
+          "cookie": [],
+          "body": null
+        },
+        {
+          "name": "localhost:8080/books/476b9105-9dc9-40a3-980b-80292dd8128d",
+          "originalRequest": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"id\": \"476b9105-9dc9-40a3-980b-80292dd8128d\",\r\n    \"name\": \"black guyyu book\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:8080/books/476b9105-9dc9-40a3-980b-80292dd8128d",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "books",
+                "476b9105-9dc9-40a3-980b-80292dd8128d"
+              ]
+            }
+          },
+          "_postman_previewlanguage": null,
+          "header": null,
+          "cookie": [],
+          "body": null
+        }
+      ]
+    }
+  ]
+}
